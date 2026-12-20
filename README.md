@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://panir.lol/media/branding/0/106de2d1.webp" alt="Panir.lol" width="80" />
+<img src="https://app.panir.lol/media/branding/0/106de2d1.webp" alt="Panir.lol" width="80" />
 
 # سیاست حریم خصوصی Panir.lol
 
-سایت رسمی سیاست حریم خصوصی [Panir.lol](https://panir.lol) — ساخته‌شده با HTML، CSS و JavaScript خالص، بدون هیچ فریم‌ورک یا وابستگی سنگین.
+سایت رسمی سیاست حریم خصوصی [Panir.lol](https://app.panir.lol) — ساخته‌شده با HTML، CSS و JavaScript خالص، بدون هیچ فریم‌ورک یا وابستگی سنگین.
 
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://pages.cloudflare.com/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -42,7 +42,7 @@ panir-privacy/
 ```
 
 
-> **نکته:** لوگوها به‌صورت مستقیم از دامنهٔ `panir.lol` بارگذاری می‌شوند و نیازی به قرار دادن فایل محلی نیست.
+> **نکته:** لوگوها به‌صورت مستقیم از دامنهٔ `app.panir.lol` بارگذاری می‌شوند و نیازی به قرار دادن فایل محلی نیست.
 
 ---
 
